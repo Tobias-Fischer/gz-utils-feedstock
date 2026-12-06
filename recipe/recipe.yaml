@@ -3,7 +3,7 @@ schema_version: 1
 context:
   component_name: utils
   repo_name: ${{ "gz-" ~ component_name }}
-  version: 3.1.1
+  version: 3.2.0
   major_version: "3"
   name: ${{ repo_name ~ major_version }}
   component_version: ${{ component_name ~ major_version }}
@@ -15,10 +15,10 @@ recipe:
 
 source:
   - url: https://github.com/gazebosim/${{ repo_name }}/archive/${{ repo_name }}${{ major_version }}_${{ version }}.tar.gz
-    sha256: e3cf80c00454c964d61948d13e79a790cfa14b82fbb0c76fbd8170105fb28761
+    sha256: 9e04ca5b0c9ebf4db9fe5869831ba65c534e9425f084157cec47e9ea269331ee
 
 build:
-  number: 4
+  number: 0
 
 outputs:
   - package:
